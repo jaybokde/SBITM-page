@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admissions | SBITM Betul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/app.js"></script>
+    <style>
+        :root {
+            --blue: #0756a5;
+            --dark-blue: #06366c;
+            --light-blue: #eaf4ff;
+            --text: #182b42;
+            --muted: #64748b;
+            --border: #dfe7f0;
+        }
+
+        body {
+            background: #fff;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        a,
+        span,
+        b,
+        small,
+        label,
+        input,
+        select,
+        textarea,
+        button {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .site-header {
+            height: 78px;
+            position: relative;
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: none;
+        }
+
+        .site-header .brand,
+        .site-header .brand small,
+        .site-header .main-nav a {
+            color: var(--text);
+        }
+
+        .site-header .brand-mark {
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        .site-header .main-nav a:hover,
+        .site-header .main-nav a.active {
+            color: var(--blue);
+        }
+
+        .site-header .main-nav .nav-apply {
+            background: var(--blue);
+            border-color: var(--blue);
+            color: #fff;
+        }
+
+        .page-hero {
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            padding: 65px 0;
+            background:
+                linear-gradient(90deg, rgba(4, 29, 56, .91), rgba(4, 38, 72, .66), rgba(4, 38, 72, .17)),
+                url("assets/sbitm-campus.jpeg") center/cover no-repeat;
+            color: #fff;
+        }
+
+        .page-hero .eyebrow {
+            color: #bfe1ff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+        }
+
+        .page-hero h1 {
+            max-width: 650px;
+            margin: 14px 0;
+            color: #fff;
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.12;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+        }
+
+        .page-hero h1 span {
+            color: #8ed0ff;
+        }
+
+        .page-hero p {
+            max-width: 600px;
+            color: #e4edf7;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        main .section {
+            padding: 75px 0;
+            background: #fff;
+        }
+
+        .admissions-layout {
+            display: grid;
+            grid-template-columns: 1fr .85fr;
+            gap: 55px;
+            align-items: start;
+        }
+
+        .admissions-layout .eyebrow,
+        .form-card .eyebrow {
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+        }
+
+        .admissions-layout h2,
+        .form-card h2 {
+            color: var(--dark-blue);
+            font-size: 34px;
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -1px;
+        }
+
+        .admissions-layout h2 span {
+            color: var(--blue);
+        }
+
+        .steps {
+            margin-top: 35px;
+        }
+
+        .steps article {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .steps article>b {
+            color: var(--blue);
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .steps h3 {
+            color: var(--dark-blue);
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        .steps p,
+        .fine-print {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .form-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 12px 35px rgba(15, 45, 80, .09);
+        }
+
+        .form-card h2 {
+            margin: 12px 0 22px;
+            font-size: 27px;
+        }
+
+        .form-card label {
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .form-card input,
+        .form-card select,
+        .form-card textarea {
+            background: #fff;
+            border: 1px solid var(--border);
+            color: var(--text);
+            font-size: 12px;
+            border-radius: 4px;
+        }
+
+        .form-card input:focus,
+        .form-card select:focus,
+        .form-card textarea:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(7, 86, 165, .10);
+        }
+
+        .form-card select option {
+            background: #fff;
+            color: var(--text);
+        }
+
+        .form-card .btn-primary,
+        .btn-primary {
+            background: var(--blue);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            border: 0;
+        }
+
+        .form-card .btn-primary:hover,
+        .btn-primary:hover {
+            background: #0564ad;
+        }
+
+        .form-message {
+            color: var(--blue);
+        }
+
+        .site-footer {
+            background: #05294f;
+            border-top: 0;
+        }
+
+        .site-footer .brand,
+        .site-footer .footer-tag,
+        .site-footer .footer-links a,
+        .site-footer .footer-bottom {
+            color: #c9d8e8;
+        }
+
+        .site-footer .brand small,
+        .site-footer .brand-mark,
+        .site-footer .footer-links b {
+            color: #8ed0ff;
+        }
+
+        .site-footer .brand-mark {
+            border-color: #8ed0ff;
+        }
+
+        @media (max-width: 700px) {
+            .site-header {
+                height: 70px;
+            }
+
+            .site-header .main-nav {
+                background: #fff;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .page-hero {
+                min-height: 300px;
+                padding: 55px 0;
+            }
+
+            main .section {
+                padding: 55px 0;
+            }
+
+            .admissions-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">ADMISSIONS / 03</span>
+                <h1>Build Your Future.<br><span>Start Your Journey.</span></h1>
+                <p>Explore SBITM Betul admission information and take the first step towards your engineering career.
+                </p>
+            </div>
+        </section>
+        <section class="section container admissions-layout">
+            <div><span class="eyebrow">THE APPLICATION JOURNEY</span>
+                <h2>Four steps.<br><span>One new beginning.</span></h2>
+                <div class="steps">
+                    <article><b>01</b>
+                        <div>
+                            <h3>Explore programs</h3>
+                            <p>Find a pathway that matches your interests and goals.</p>
+                        </div>
+                    </article>
+                    <article><b>02</b>
+                        <div>
+                            <h3>Check requirements</h3>
+                            <p>Review the eligibility and documentation requirements for your chosen program.</p>
+                        </div>
+                    </article>
+                    <article><b>03</b>
+                        <div>
+                            <h3>Submit an application</h3>
+                            <p>Complete the official application when the admissions cycle opens.</p>
+                        </div>
+                    </article>
+                    <article><b>04</b>
+                        <div>
+                            <h3>Hear from us</h3>
+                            <p>Follow the official instructions for next steps and decisions.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="fine-print">Please confirm current dates, fees and eligibility requirements on the official
+                    SBITM Betul website.</p>
+            </div>
+            <form class="form-card" id="admission-form"><span class="eyebrow">START A CONVERSATION</span>
+                <h2>Request information</h2><label>Full name<input name="name" required
+                        placeholder="Your name"></label><label>Email address<input name="email" type="email" required
+                        placeholder="you@example.com"></label><label>Area of interest<select name="program" required>
+                        <option value="">Choose a school</option>
+                        <option>Computing & AI</option>
+                        <option>Engineering</option>
+                        <option>Business</option>
+                        <option>Design</option>
+                    </select></label><label>Your question<textarea name="message" rows="4"
+                        placeholder="What would you like to know?"></textarea></label><button class="btn btn-primary"
+                    type="submit">Send enquiry ↗</button>
+                <p class="form-message" aria-live="polite"></p>
+                <p class="fine-print">Demo form only: it does not transmit or store personal information.</p>
+            </form>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+</body>
+
+</html>

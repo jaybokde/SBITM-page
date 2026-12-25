@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Life | SBITM Betul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/app.js"></script>
+    <style>
+        :root {
+            --blue: #0756a5;
+            --dark-blue: #06366c;
+            --light-blue: #eaf4ff;
+            --text: #182b42;
+            --muted: #64748b;
+            --border: #dfe7f0;
+        }
+
+        body {
+            background: #fff;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        a,
+        span,
+        time,
+        b,
+        small {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .site-header {
+            height: 78px;
+            position: relative;
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: none;
+        }
+
+        .site-header .brand,
+        .site-header .brand small,
+        .site-header .main-nav a {
+            color: var(--text);
+        }
+
+        .site-header .brand-mark {
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        .site-header .main-nav a:hover,
+        .site-header .main-nav a.active {
+            color: var(--blue);
+        }
+
+        .site-header .main-nav .nav-apply {
+            background: var(--blue);
+            border-color: var(--blue);
+            color: #fff;
+        }
+
+        .page-hero {
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            padding: 65px 0;
+            background:
+                linear-gradient(90deg, rgba(4, 29, 56, .91), rgba(4, 38, 72, .66), rgba(4, 38, 72, .17)),
+                url("assets/sbitm-campus.jpeg") center/cover no-repeat;
+            color: #fff;
+        }
+
+        .page-hero .eyebrow {
+            color: #bfe1ff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+        }
+
+        .page-hero h1 {
+            max-width: 650px;
+            margin: 14px 0;
+            color: #fff;
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.12;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+        }
+
+        .page-hero h1 span {
+            color: #8ed0ff;
+        }
+
+        .page-hero p {
+            max-width: 600px;
+            color: #e4edf7;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        main .section {
+            padding: 75px 0;
+            background: #fff;
+        }
+
+        .life-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 12px 35px rgba(15, 45, 80, .07);
+        }
+
+        .card-kicker,
+        .event-list time,
+        .detail-row small {
+            color: var(--blue);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+        }
+
+        .life-card h3 {
+            color: var(--dark-blue);
+            font-size: 21px;
+            font-weight: 800;
+            margin: 12px 0 8px;
+            letter-spacing: -.5px;
+        }
+
+        .life-card p,
+        .event-list p,
+        .split-section>div>p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .section-alt {
+            background: #f7faff;
+            border: 0;
+        }
+
+        .split-section h2 {
+            color: var(--dark-blue);
+            font-size: clamp(27px, 3vw, 38px);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .split-section h2 span {
+            color: var(--blue);
+        }
+
+        .split-section .eyebrow {
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+        }
+
+        .event-list article {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .event-list h3 {
+            color: var(--dark-blue);
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        .fine-print {
+            color: var(--muted);
+        }
+
+        .gallery-heading {
+            max-width: 650px;
+            margin-bottom: 28px;
+        }
+
+        .gallery-heading h2 {
+            color: var(--dark-blue);
+            font-size: clamp(27px, 3vw, 38px);
+            line-height: 1.2;
+        }
+
+        .gallery-heading h2 span {
+            color: var(--blue);
+        }
+
+        .gallery-heading p {
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 19px;
+        }
+
+        .gallery-card {
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .gallery-card img {
+            display: block;
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            transition: .3s;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .gallery-card h3 {
+            color: var(--dark-blue);
+            font-size: 14px;
+            padding: 15px;
+            margin: 0;
+        }
+
+        .gallery-source {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 18px;
+        }
+
+        .site-footer {
+            background: #05294f;
+            border-top: 0;
+        }
+
+        .site-footer .brand,
+        .site-footer .footer-tag,
+        .site-footer .footer-links a,
+        .site-footer .footer-bottom {
+            color: #c9d8e8;
+        }
+
+        .site-footer .brand small,
+        .site-footer .brand-mark,
+        .site-footer .footer-links b {
+            color: #8ed0ff;
+        }
+
+        .site-footer .brand-mark {
+            border-color: #8ed0ff;
+        }
+
+        @media (max-width: 700px) {
+            .site-header {
+                height: 70px;
+            }
+
+            .site-header .main-nav {
+                background: #fff;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .page-hero {
+                min-height: 300px;
+                padding: 55px 0;
+            }
+
+            main .section {
+                padding: 55px 0;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-card img {
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">CAMPUS LIFE / 04</span>
+                <h1>Discover Campus Life.<br><span>Grow Beyond the Classroom.</span></h1>
+                <p>Experience learning through friendships, student activities, shared spaces and practical
+                    opportunities
+                    at SBITM Betul.</p>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="life-grid">
+                <article class="life-card life-tall">
+                    <div class="life-img life-library"></div>
+                    <div><span class="card-kicker">01 / FOCUS</span>
+                        <h3>Spaces to think.</h3>
+                        <p>Quiet study areas, collaborative zones and room to explore new ideas.</p>
+                    </div>
+                </article>
+                <article class="life-card">
+                    <div class="life-img life-lab"></div>
+                    <div><span class="card-kicker">02 / EXPERIMENT</span>
+                        <h3>Learn by doing.</h3>
+                        <p>Hands-on labs and project spaces for testing what is possible.</p>
+                    </div>
+                </article>
+                <article class="life-card">
+                    <div class="life-img life-community"></div>
+                    <div><span class="card-kicker">03 / CONNECT</span>
+                        <h3>Grow together.</h3>
+                        <p>Clubs, events and communities built around shared interests.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="gallery-heading">
+                    <span class="eyebrow">CAMPUS LIFE</span>
+                    <h2>Life at <span>SBITM</span></h2>
+                    <p>Explore campus photographs and student-related activities associated with the institute.</p>
+                </div>
+                <div class="gallery-grid">
+                    <article class="gallery-card">
+                        <img src="https://assets.allegiance-educare.com/colleges/1484627749eewf.JPG"
+                            alt="SBITM student activity" loading="lazy">
+                        <h3>Student Activities</h3>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://image-static.collegedunia.com/public/college_data/images/campusimage/1484627802sspfsdjghg.JPG"
+                            alt="SBITM campus activity" loading="lazy">
+                        <h3>Campus Activities</h3>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://image-static.collegedunia.com/public/college_data/images/campusimage/1484627749ev.jpg"
+                            alt="SBITM awards and recognition" loading="lazy">
+                        <h3>Awards &amp; Recognition</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container split-section">
+                <div><span class="eyebrow">WHAT'S HAPPENING</span>
+                    <h2>Make room for<br><span>something new.</span></h2>
+                </div>
+                <div class="event-list">
+                    <article><time>01 / COMMUNITY</time>
+                        <h3>Student club showcase</h3>
+                        <p>Meet student groups and discover new interests.</p>
+                    </article>
+                    <article><time>02 / IDEAS</time>
+                        <h3>Open innovation evening</h3>
+                        <p>Share early concepts, get feedback and meet collaborators.</p>
+                    </article>
+                    <article><time>03 / CULTURE</time>
+                        <h3>Campus creative week</h3>
+                        <p>A celebration of making, performance and expression.</p>
+                    </article>
+                    <p class="fine-print">Events shown are fictional examples, not confirmed dates.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+</body>
+
+</html>

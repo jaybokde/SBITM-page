@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | SBITM Betul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/app.js"></script>
+    <style>
+        :root {
+            --blue: #0756a5;
+            --dark-blue: #06366c;
+            --light-blue: #eaf4ff;
+            --text: #182b42;
+            --muted: #64748b;
+            --border: #dfe7f0;
+        }
+
+        body {
+            background: #fff;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        a,
+        label,
+        input,
+        textarea,
+        button {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .site-header {
+            height: 78px;
+            position: relative;
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: none;
+        }
+
+        .site-header .brand,
+        .site-header .brand small,
+        .site-header .main-nav a {
+            color: var(--text);
+        }
+
+        .site-header .brand-mark {
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        .site-header .main-nav a:hover,
+        .site-header .main-nav a.active {
+            color: var(--blue);
+        }
+
+        .site-header .main-nav .nav-apply {
+            background: var(--blue);
+            border-color: var(--blue);
+            color: #fff;
+        }
+
+        .page-hero {
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, rgba(4, 29, 56, .91), rgba(4, 38, 72, .66), rgba(4, 38, 72, .17)),
+                url("assets/sbitm-campus.jpeg") center/cover no-repeat;
+            color: #fff;
+        }
+
+        .page-hero .container {
+            padding: 65px 0;
+        }
+
+        .page-hero .eyebrow {
+            color: #bfe1ff;
+            font-size: 11px;
+            letter-spacing: 1.7px;
+        }
+
+        .page-hero h1 {
+            max-width: 650px;
+            margin: 14px 0;
+            color: #fff;
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.12;
+        }
+
+        .page-hero h1 span {
+            color: #8ed0ff;
+        }
+
+        .page-hero p {
+            max-width: 600px;
+            color: #e4edf7;
+            font-size: 15px;
+        }
+
+        main .section {
+            padding: 75px 0;
+            background: #fff;
+        }
+
+        .admissions-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: start;
+        }
+
+        .contact-details .eyebrow,
+        .form-card .eyebrow {
+            color: var(--blue);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.7px;
+        }
+
+        .contact-details h2,
+        .form-card h2 {
+            color: var(--dark-blue);
+        }
+
+        .contact-details h2 {
+            margin: 12px 0 20px;
+            font-size: 34px;
+        }
+
+        .contact-details h2 span {
+            color: var(--blue);
+        }
+
+        .detail-row {
+            border-bottom: 1px solid var(--border);
+            padding: 18px 0;
+        }
+
+        .detail-row small {
+            color: var(--blue);
+            font-size: 9px;
+            letter-spacing: 1.3px;
+        }
+
+        .detail-row p {
+            color: var(--text);
+            margin: 7px 0 0;
+        }
+
+        .fine-print {
+            color: var(--muted);
+        }
+
+        .form-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 12px 35px rgba(15, 45, 80, .09);
+        }
+
+        .form-card h2 {
+            margin: 12px 0 22px;
+            font-size: 27px;
+        }
+
+        .form-card label {
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .form-card input,
+        .form-card textarea {
+            background: #fff;
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .form-card input:focus,
+        .form-card textarea:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(7, 86, 165, .10);
+        }
+
+        .form-card .btn-primary,
+        .btn-primary {
+            background: var(--blue);
+            color: #fff;
+        }
+
+        .form-card .btn-primary:hover,
+        .btn-primary:hover {
+            background: #0564ad;
+        }
+
+        .form-message {
+            color: var(--blue);
+        }
+
+        .site-footer {
+            background: #05294f;
+            border-top: 0;
+        }
+
+        .site-footer .brand,
+        .site-footer .footer-tag,
+        .site-footer .footer-links a,
+        .site-footer .footer-bottom {
+            color: #c9d8e8;
+        }
+
+        .site-footer .brand small,
+        .site-footer .brand-mark,
+        .site-footer .footer-links b {
+            color: #8ed0ff;
+        }
+
+        .site-footer .brand-mark {
+            border-color: #8ed0ff;
+        }
+
+        @media (max-width: 700px) {
+            .site-header {
+                height: 70px;
+            }
+
+            .site-header .main-nav {
+                background: #fff;
+                border-bottom: 1px solid var(--border);
+            }
+
+            main .section {
+                padding: 55px 0;
+            }
+
+            .admissions-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">CONTACT / 06</span>
+                <h1>Let's start a<br><span>conversation.</span></h1>
+                <p>Questions about programs, admissions or campus life? Send a message using the demo form.</p>
+            </div>
+        </section>
+        <section class="section container admissions-layout">
+            <div class="contact-details"><span class="eyebrow">CONNECT WITH SBITM</span>
+                <h2>We're here<br><span>to help.</span></h2>
+                <div class="detail-row"><small>GENERAL ENQUIRIES</small>
+                    <p>info@sbitmbetul.edu.in</p>
+                </div>
+                <div class="detail-row"><small>ADMISSIONS</small>
+                    <p>admissions@sbitmbetul.edu.in</p>
+                </div>
+                <div class="detail-row"><small>CAMPUS</small>
+                    <p>8th Mile Stone, Gram Gohchi<br>Betul-Bhopal Highway, Betul, Madhya Pradesh</p>
+                </div>
+                <p class="fine-print">Please verify contact details on the official institute website.</p>
+            </div>
+            <form class="form-card" id="contact-form"><span class="eyebrow">SEND A MESSAGE</span>
+                <h2>How can we help?</h2><label>Your name<input name="name" required
+                        placeholder="Your name"></label><label>Email address<input name="email" type="email" required
+                        placeholder="you@example.com"></label><label>Subject<input name="subject" required
+                        placeholder="What is this about?"></label><label>Message<textarea name="message" rows="4"
+                        required placeholder="Write your message..."></textarea></label><button class="btn btn-primary"
+                    type="submit">Send message ↗</button>
+                <p class="form-message" aria-live="polite"></p>
+                <p class="fine-print">Demo form only: no message is sent.</p>
+            </form>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+</body>
+
+</html>

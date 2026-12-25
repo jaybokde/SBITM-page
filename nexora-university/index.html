@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Shri Balaji Institute of Technology & Management, Betul - Engineering and technical education.">
+  <title>SBITM | Shri Balaji Institute of Technology & Management</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #0756a5;
+      --dark-blue: #06366c;
+      --light-blue: #eaf4ff;
+      --text: #182b42;
+      --muted: #64748b;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --shadow: 0 12px 35px rgba(15, 45, 80, .09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -.045em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: var(--dark-blue);
+      color: #fff;
+      padding: 9px 0;
+      font-size: 12px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, .06);
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo {
+      width: 60px;
+      height: 60px;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+
+    .brand h2 {
+      font-size: 16px;
+      line-height: 1.35;
+      color: var(--dark-blue);
+    }
+
+    .brand span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    .header-logos {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+      margin-right: 4px;
+    }
+
+    .header-logos img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      object-position: center;
+      image-rendering: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-btn {
+      background: var(--blue);
+      color: white !important;
+      padding: 12px 18px;
+      border-radius: 6px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: var(--light-blue);
+      color: var(--blue);
+      padding: 9px 12px;
+      font-size: 23px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 590px;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(4, 29, 56, .91), rgba(4, 38, 72, .66), rgba(4, 38, 72, .17)),
+        url("assets/sbitm-campus.jpeg") center/cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding: 90px 0;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, .15);
+      border: 1px solid rgba(255, 255, 255, .35);
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      margin-bottom: 23px;
+    }
+
+    .hero h1 {
+      font-size: clamp(52px, 7vw, 88px);
+      line-height: 1.08;
+      margin-bottom: 22px;
+      letter-spacing: -1.5px;
+    }
+
+    .hero h1 span {
+      color: #8ed0ff;
+    }
+
+    .hero p {
+      color: #e4edf7;
+      font-size: 16px;
+      max-width: 590px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13px;
+      transition: .25s;
+      margin: 5px 8px 5px 0;
+    }
+
+    .btn-primary {
+      background: #0878d1;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #0560aa;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid white;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--dark-blue);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading small {
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 800;
+      font-size: 11px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px, 3vw, 38px);
+      color: var(--dark-blue);
+      margin: 9px 0 12px;
+      line-height: 1.08;
+      letter-spacing: -.045em;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+      font-size: 14px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .about-img {
+      height: 420px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-content small {
+      color: var(--blue);
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .about-content h2 {
+      font-size: 34px;
+      line-height: 1.25;
+      color: var(--dark-blue);
+      margin: 12px 0 18px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 20px 0;
+    }
+
+    .check-list li {
+      margin: 11px 0;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: #0780d8;
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .stats {
+      background: var(--dark-blue);
+      color: white;
+      padding: 40px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat h3 {
+      font-size: 34px;
+      color: #8ed0ff;
+    }
+
+    .stat p {
+      font-size: 12px;
+      color: #d8e6f5;
+    }
+
+    .courses {
+      background: #f7faff;
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .course-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 27px;
+      transition: .25s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+      border-color: #a8d2f5;
+    }
+
+    .course-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--light-blue);
+      color: var(--blue);
+      font-size: 24px;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .course-icon img {
+      width: 52px;
+      height: 52px;
+      object-fit: cover;
+    }
+
+    .course-card h3 {
+      color: var(--dark-blue);
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .course-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 17px;
+    }
+
+    .course-card a {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .campus-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      grid-template-rows: 210px 210px;
+      gap: 16px;
+    }
+
+    .campus-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #dceaf7;
+    }
+
+    .campus-item:first-child {
+      grid-row: span 2;
+    }
+
+    .campus-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .4s;
+    }
+
+    .campus-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .campus-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 35px 16px 15px;
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      background: linear-gradient(transparent, rgba(0, 0, 0, .75));
+    }
+
+    .admission {
+      background: linear-gradient(110deg, #06366c, #0878d1);
+      color: white;
+      text-align: center;
+    }
+
+    .admission h2 {
+      font-size: 35px;
+      margin-bottom: 13px;
+    }
+
+    .admission p {
+      color: #e2efff;
+      max-width: 650px;
+      margin: 0 auto 25px;
+      font-size: 14px;
+    }
+
+    .admission .btn {
+      background: white;
+      color: var(--dark-blue);
+    }
+
+    .contact {
+      background: #f7faff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+      color: var(--dark-blue);
+      margin-bottom: 20px;
+      font-size: 21px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 13px;
+      margin: 19px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact-item strong {
+      color: var(--dark-blue);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .contact-icon {
+      color: var(--blue);
+      font-size: 21px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 13px;
+      font: inherit;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--blue);
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      border: 0;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #05294f;
+      color: white;
+      padding: 55px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 35px;
+    }
+
+    footer h3 {
+      font-size: 17px;
+      margin-bottom: 17px;
+    }
+
+    footer p,
+    footer a {
+      color: #c9d8e8;
+      font-size: 12px;
+    }
+
+    footer a {
+      display: block;
+      margin: 9px 0;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255, 255, 255, .15);
+      text-align: center;
+      padding-top: 20px;
+      color: #b7c8da;
+      font-size: 11px;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 12px;
+        font-size: 11px;
+      }
+
+      .about-grid {
+        gap: 30px;
+      }
+
+      .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .topbar-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .navbar {
+        min-height: 75px;
+      }
+
+      .brand h2 {
+        font-size: 13px;
+      }
+
+      .logo,
+      .logo img {
+        width: 46px;
+        height: 46px;
+      }
+
+      .header-logos {
+        margin-right: 8px;
+      }
+
+      .header-logos img {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+        object-position: center;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 9px 0;
+      }
+
+      .nav-links .nav-btn {
+        text-align: center;
+      }
+
+      .hero {
+        min-height: 540px;
+        background-position: center;
+      }
+
+      .hero-content {
+        padding: 65px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-img {
+        height: 300px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+      }
+
+      .course-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .campus-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 170px 170px;
+      }
+
+      .campus-item:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .campus-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 210px);
+      }
+
+      .campus-item:first-child {
+        grid-column: auto;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 8th Mile Stone, Betul–Bhopal Highway, Betul, Madhya Pradesh</span>
+      <span>☎ 07141-239123 | Official Website: sbitmbetul.edu.in</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <div class="logo">
+          <img src="assets/sbitm-logo.jpeg" alt="SBITM logo">
+        </div>
+        <div>
+          <h2>SBITM</h2>
+          <span>Shri Balaji Institute of Technology & Management</span>
+        </div>
+      </a>
+
+      <div class="header-logos" aria-label="RGPV and AICTE logos">
+        <img src="assets/rgpv-logo.png" alt="RGPV logo">
+        <img src="assets/aicte-logo.png" alt="AICTE logo">
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="campus-life.html">Campus Life</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://sbitmbetul.edu.in/" class="nav-btn" target="_blank" rel="noopener noreferrer">Apply Now</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag">WELCOME TO SBITM BETUL</span>
+          <h1>Building Skills.<br>Creating <span>Futures.</span></h1>
+          <p>
+            Welcome to Shri Balaji Institute of Technology & Management,
+            Betul. Explore technical education, learning opportunities
+            and a campus environment focused on student development.
+          </p>
+          <a href="about.html" class="btn btn-primary">Explore Our College →</a>
+          <a href="academics.html" class="btn btn-outline">Explore Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-img">
+          <img src="https://image-static.collegedunia.com/public/college_data/images/appImage/148498247057991ap.jpg"
+            alt="Shri Balaji Institute of Technology and Management campus">
+        </div>
+
+        <div class="about-content">
+          <small>ABOUT OUR INSTITUTE</small>
+          <h2>Welcome to Shri Balaji Institute of Technology & Management</h2>
+          <p>
+            Shri Balaji Institute of Technology & Management (SBITM) is
+            located at Gram Gohchi, on the Betul–Bhopal Highway in Betul,
+            Madhya Pradesh.
+          </p>
+          <p>
+            The institute aims to provide students with opportunities
+            to develop technical knowledge, practical skills and
+            professional capabilities.
+          </p>
+
+          <ul class="check-list">
+            <li>Technical and professional learning</li>
+            <li>Student-focused academic environment</li>
+            <li>Opportunities for practical skill development</li>
+            <li>Campus and extracurricular activities</li>
+          </ul>
+
+          <a href="https://sbitmbetul.edu.in/" target="_blank" rel="noopener" class="btn btn-primary">
+            Visit Official Website →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="container stats-grid">
+        <div class="stat">
+          <h3>2009</h3>
+          <p>Year Established</p>
+        </div>
+        <div class="stat">
+          <h3>SBITM</h3>
+          <p>Our Institute</p>
+        </div>
+        <div class="stat">
+          <h3>Betul</h3>
+          <p>Madhya Pradesh</p>
+        </div>
+        <div class="stat">
+          <h3>Learn</h3>
+          <p>Grow and Develop</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="courses" id="academics">
+      <div class="container">
+        <div class="section-heading">
+          <small>ACADEMIC PROGRAMS</small>
+          <h2>Explore Our Academic Areas</h2>
+          <p>
+            Explore technical and engineering disciplines. Confirm
+            current course availability and admission details with
+            the institute before applying.
+          </p>
+        </div>
+
+        <div class="course-grid">
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/cs-logo.png.png" alt="Computer Science"></div>
+            <h3>Computer Science Engineering</h3>
+            <p>Explore computing, software development, programming and modern technologies.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/AIDS-logo.png.png" alt="AI and Data Science"></div>
+            <h3>AI & Data Science</h3>
+            <p>Explore artificial intelligence, data analysis and emerging computing fields.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/ME-logo.png.png" alt="Mechanical Engineering">
+            </div>
+            <h3>Mechanical Engineering</h3>
+            <p>Learn about machines, manufacturing, design and engineering systems.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/CE-logo.png.png" alt="Civil Engineering"></div>
+            <h3>Civil Engineering</h3>
+            <p>Explore construction, structural design and infrastructure development.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/EEE-logo.png.png" alt="Electrical and Electronics">
+            </div>
+            <h3>Electrical & Electronics</h3>
+            <p>Study electrical systems, electronics and related technologies.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+
+          <div class="course-card">
+            <div class="course-icon"><img src="assets/Poly-logo.png.png" alt="Diploma and Polytechnic"></div>
+            <h3>Diploma / Polytechnic</h3>
+            <p>Explore diploma-level technical education and practical learning.</p>
+            <a href="contact.html">ENQUIRE NOW →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="campus">
+      <div class="container">
+        <div class="section-heading">
+          <small>CAMPUS LIFE</small>
+          <h2>Discover Our Campus</h2>
+          <p>
+            Explore campus surroundings and student activities
+            through these institute photographs.
+          </p>
+        </div>
+
+        <div class="campus-grid">
+          <div class="campus-item">
+            <img src="https://image-static.collegedunia.com/public/college_data/images/campusimage/1484629934CAMMM.jpg"
+              alt="SBITM college building">
+            <div class="campus-caption">College Campus</div>
+          </div>
+
+          <div class="campus-item">
+            <img
+              src="https://image-static.collegedunia.com/public/college_data/images/campusimage/1484627802sspfsdjghg.JPG"
+              alt="Student activity at SBITM">
+            <div class="campus-caption">Student Activities</div>
+          </div>
+
+          <div class="campus-item">
+            <img src="https://assets.allegiance-educare.com/colleges/1484627749eewf.JPG" alt="College event">
+            <div class="campus-caption">College Events</div>
+          </div>
+
+          <div class="campus-item">
+            <img src="https://assets.allegiance-educare.com/colleges/1484627749eeeeeeeeeeef.jpg" alt="College ceremony">
+            <div class="campus-caption">Campus Celebrations</div>
+          </div>
+
+          <div class="campus-item">
+            <img src="https://image-static.collegedunia.com/public/college_data/images/appImage/148498247057991ap.jpg"
+              alt="Institute building">
+            <div class="campus-caption">Institute Building</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="admission" id="admissions">
+      <div class="container">
+        <h2>Start Your Journey with SBITM</h2>
+        <p>
+          Interested in joining Shri Balaji Institute of Technology
+          & Management? Contact the institute for current admission
+          procedures, eligibility, available programs and fees.
+        </p>
+        <a href="https://sbitmbetul.edu.in/" target="_blank" rel="noopener" class="btn">
+          Official Website →
+        </a>
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <small>GET IN TOUCH</small>
+          <h2>Contact Our Institute</h2>
+          <p>Connect with SBITM for information about courses and admissions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Institute Information</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>College Address</strong>
+                8th Mile Stone, Gram Gohchi, Betul–Bhopal Highway,
+                Betul, Madhya Pradesh 460005
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">☎</div>
+              <div>
+                <strong>Phone</strong>
+                07141-239123
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🌐</div>
+              <div>
+                <strong>Official Website</strong>
+                <a href="https://sbitmbetul.edu.in/" target="_blank" rel="noopener">
+                  sbitmbetul.edu.in
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🗺️</div>
+              <div>
+                <strong>Location</strong>
+                Betul, Madhya Pradesh, India
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3>Send an Enquiry</h3>
+            <form id="enquiryForm">
+              <input type="text" id="name" placeholder="Your Full Name" required>
+              <input type="email" id="email" placeholder="Your Email Address" required>
+              <input type="tel" id="phone" placeholder="Your Phone Number">
+              <textarea id="message" placeholder="Write your enquiry..." required></textarea>
+              <button type="submit" class="btn btn-primary">Submit Enquiry →</button>
+            </form>
+            <p id="formMessage" style="font-size:12px;color:#64748b;margin-top:10px;">
+              This demo form opens your email application. It does not store enquiries.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>SBITM</h3>
+          <p>
+            Shri Balaji Institute of Technology & Management,
+            Betul, Madhya Pradesh. A place for learning,
+            technical education and student development.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="campus-life.html">Campus Life</a>
+          <a href="admissions.html">Admissions</a>
+        </div>
+
+        <div>
+          <h3>Useful Links</h3>
+          <a href="https://sbitmbetul.edu.in/" target="_blank" rel="noopener">Official Website</a>
+          <a href="https://dte.mponline.gov.in/" target="_blank" rel="noopener">MP DTE Portal</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © <span id="year"></span> Shri Balaji Institute of Technology & Management.
+        Website design demonstration.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      menuToggle.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("enquiryForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      const subject = encodeURIComponent("SBITM Website Enquiry");
+      const body = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\nPhone: " + phone +
+        "\n\nEnquiry: " + message
+      );
+
+      document.getElementById("formMessage").textContent =
+        "Your email application should open. Please send the prepared message.";
+
+      window.location.href =
+        "mailto:?subject=" + subject + "&body=" + body;
+    });
+  </script>
+
+</body>
+
+</html>

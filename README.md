@@ -1,5 +1,5 @@
 Shri Balaji Institute of Technology & Management — Multi-page Website
-A responsive, dark-cinematic fictional university website built with HTML, CSS and vanilla JavaScript.
+A responsive,cinematic fictional university website built with HTML, CSS and vanilla JavaScript.
 
 Pages
 index.html — Home
